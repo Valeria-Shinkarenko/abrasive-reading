@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  color: black;
+}
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.main {
+  display: flex;
+  flex: 1;
+}
+.section {
+  width: 20%;
+  background-color: #e6b422; /* золотисто-песочный */
+}
+.article {
+  width: 60%;
+  background-color: #f4a460; /* тёплый охра */
+}
+.aside {
+  width: 20%;
+  background-color: #cd853f; /* терракотовый */
+}
+header {
+  background-color: #d2691e;
+  height: 5vh;
+  text-align: center;
+}
+footer {
+  background-color: #8b4513;
+  height: 4vh;
+  text-align: center;
+}
+@media (max-width: 800px) {
+  .main { flex-direction: column; }
+  .section, .article, .aside { width: 100%; }
+}

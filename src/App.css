@@ -1,0 +1,721 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'Georgia', 'Times New Roman', serif;
+  background: #F2E6D8;  /* тёплый кремовый фон */
+}
+
+.app {
+  max-width: 1400px;
+  margin: 0 auto;
+  background: #FFF9F0;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  border-radius: 0 0 20px 20px;
+}
+
+/* ===== Логотип (верх) ===== */
+.header-logo {
+  background: linear-gradient(145deg, #C17A3B 0%, #A0522D 100%);
+  padding: 30px 25px;
+  text-align: center;
+  border-radius: 0 0 30px 30px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.logo-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.logo-icon {
+  font-size: 3.5rem;
+  filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.2));
+}
+
+.header-logo h1 {
+  color: #FFF5E8;
+  font-size: 2rem;
+  margin: 0;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.15);
+  font-family: 'Georgia', serif;
+}
+
+.header-logo p {
+  color: #FFE2B5;
+  margin-top: 8px;
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+/* ===== Основная область ===== */
+.main-layout {
+  display: flex;
+  min-height: 550px;
+  background: #FFF9F0;
+  gap: 2px;
+}
+
+/* ===== Левая колонка ===== */
+.left-column {
+  width: 240px;
+  background: #E8C48A;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0 15px 15px 0;
+  margin: 5px 0;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.03);
+}
+
+/* Главное меню */
+.main-menu {
+  padding: 20px 15px;
+  border-bottom: 2px solid #D4A76A;
+}
+
+.main-menu h3 {
+  color: #5C3A1E;
+  margin-bottom: 15px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #D4A76A;
+  font-family: 'Georgia', serif;
+  font-size: 1.2rem;
+}
+
+.menu-link {
+  display: block;
+  color: #4A2E1A;
+  text-decoration: none;
+  padding: 10px 12px;
+  margin: 6px 0;
+  background: rgba(255, 245, 225, 0.6);
+  border-radius: 12px;
+  transition: all 0.25s ease;
+  font-weight: 500;
+}
+
+.menu-link:hover {
+  background: #C17A3B;
+  color: #FFF5E8;
+  transform: translateX(6px);
+  box-shadow: 2px 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Выпадающее меню */
+.dropdown {
+  margin: 6px 0;
+}
+
+.dropdown-btn {
+  width: 100%;
+  text-align: left;
+  background: rgba(255, 245, 225, 0.6);
+  color: #4A2E1A;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.dropdown-btn:hover {
+  background: #C17A3B;
+  color: #FFF5E8;
+}
+
+.dropdown-content {
+  margin-left: 18px;
+  margin-top: 6px;
+  padding-left: 8px;
+  border-left: 2px solid #D4A76A;
+}
+
+.dropdown-content a {
+  display: block;
+  color: #5C3A1E;
+  text-decoration: none;
+  padding: 7px 12px;
+  font-size: 0.9rem;
+  background: rgba(255, 245, 225, 0.4);
+  border-radius: 10px;
+  margin: 4px 0;
+  transition: all 0.2s;
+}
+
+.dropdown-content a:hover {
+  background: #D4A76A;
+  color: #3A2510;
+  transform: translateX(4px);
+}
+
+/* Баннеры слева */
+.left-banners {
+  flex: 1;
+  padding: 20px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.banner-item {
+  background: linear-gradient(135deg, rgba(255, 235, 200, 0.8), rgba(232, 196, 138, 0.5));
+  padding: 14px;
+  border-radius: 16px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 0.9rem;
+  border: 1px solid #D4A76A;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+
+.banner-item:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, rgba(255, 245, 220, 0.9), rgba(232, 196, 138, 0.7));
+}
+
+.banner-item span {
+  font-size: 1.8rem;
+}
+
+/* ===== Центральная колонка ===== */
+.center-column {
+  flex: 1;
+  background: #FFF3E4;
+}
+
+.content-area {
+  padding: 30px;
+  min-height: 550px;
+}
+
+.content-area h1, .content-area h2 {
+  color: #5C3A1E;
+  margin-bottom: 18px;
+  font-family: 'Georgia', serif;
+  border-left: 4px solid #C17A3B;
+  padding-left: 15px;
+}
+
+.content-area h3 {
+  color: #7A4E2A;
+  margin: 15px 0 10px 0;
+}
+
+.content-area p {
+  line-height: 1.65;
+  margin-bottom: 12px;
+  color: #3A2A1E;
+}
+
+/* Новости */
+.news-item {
+  background: rgba(255, 245, 235, 0.8);
+  padding: 18px;
+  border-radius: 20px;
+  margin-bottom: 18px;
+  border: 1px solid #E8C48A;
+  transition: all 0.2s;
+}
+
+.news-item:hover {
+  background: rgba(255, 245, 235, 1);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.news-item h3 {
+  color: #A0522D;
+  margin-top: 0;
+}
+
+/* Контакты */
+.contact-info {
+  background: rgba(232, 196, 138, 0.3);
+  padding: 20px;
+  border-radius: 20px;
+  margin-bottom: 25px;
+  border: 1px solid #E8C48A;
+}
+
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  max-width: 450px;
+  padding: 12px;
+  border: 2px solid #E8C48A;
+  border-radius: 12px;
+  font-family: inherit;
+  background: #FFFEF8;
+  transition: border-color 0.2s;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+  outline: none;
+  border-color: #C17A3B;
+}
+
+/* Кнопки */
+button {
+  background: #C17A3B;
+  color: #FFF5E8;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 12px;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.25s;
+}
+
+button:hover {
+  background: #A0522D;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Таблица продуктов */
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #FFFEF8;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.products-table th {
+  background: #C17A3B;
+  color: #FFF5E8;
+  padding: 14px;
+  font-weight: 600;
+}
+
+.products-table td {
+  padding: 12px;
+  border-bottom: 1px solid #E8C48A;
+}
+
+.products-table tr:hover {
+  background: #FFF3E4;
+}
+
+/* ===== Правая колонка ===== */
+.right-column {
+  width: 260px;
+  background: #E8C48A;
+  display: flex;
+  flex-direction: column;
+  border-radius: 15px 0 0 15px;
+  margin: 5px 0;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.03);
+}
+
+/* Облако тегов */
+.tag-cloud {
+  padding: 20px;
+  border-bottom: 2px solid #D4A76A;
+}
+
+.tag-cloud h3 {
+  color: #5C3A1E;
+  margin-bottom: 18px;
+  font-family: 'Georgia', serif;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tag {
+  background: rgba(255, 245, 235, 0.8);
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #5C3A1E;
+}
+
+.tag:hover {
+  background: #C17A3B;
+  color: #FFF5E8;
+  transform: scale(1.03);
+}
+
+/* Баннеры справа */
+.right-banners {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.banner-card {
+  background: linear-gradient(145deg, rgba(255, 245, 235, 0.9), rgba(232, 196, 138, 0.5));
+  padding: 18px;
+  border-radius: 20px;
+  text-align: center;
+  border: 1px solid #D4A76A;
+  transition: transform 0.2s;
+}
+
+.banner-card:hover {
+  transform: translateY(-3px);
+}
+
+.banner-card h4 {
+  color: #5C3A1E;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.banner-card p {
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+  color: #4A2E1A;
+}
+
+.banner-card button {
+  background: #A0522D;
+  padding: 6px 18px;
+  font-size: 0.8rem;
+}
+
+/* ===== Нижняя строка ===== */
+.footer-bottom {
+  background: #5C3A1E;
+  color: #FFE8C8;
+  padding: 22px;
+  text-align: center;
+  border-radius: 30px 30px 0 0;
+  margin-top: 5px;
+}
+
+.footer-contacts {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-bottom: 12px;
+}
+
+.footer-copyright {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+/* ===== Библиотека (книги) ===== */
+.book-library {
+  padding: 5px;
+}
+
+.books-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 15px;
+}
+
+.book-card {
+  display: flex;
+  gap: 20px;
+  background: rgba(255, 248, 240, 0.9);
+  border-radius: 20px;
+  padding: 20px;
+  transition: all 0.25s;
+  border: 1px solid #E8C48A;
+}
+
+.book-card:hover {
+  background: #FFF9F0;
+  transform: translateX(6px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+}
+
+.book-icon {
+  font-size: 2.8rem;
+  min-width: 55px;
+  text-align: center;
+}
+
+.book-info h3 {
+  color: #A0522D;
+  margin-bottom: 6px;
+}
+
+.book-author {
+  font-style: italic;
+  color: #8B6914;
+  margin-bottom: 6px;
+}
+
+.book-genre {
+  display: inline-block;
+  background: #D4A76A;
+  color: #3A2510;
+  font-size: 0.7rem;
+  padding: 3px 12px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.book-description {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: #4A3A2A;
+}
+
+.book-btn {
+  background: #C17A3B;
+  padding: 6px 20px;
+  font-size: 0.85rem;
+  margin-top: 10px;
+}
+
+/* Фильтр жанров */
+.genre-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0 15px;
+}
+
+.genre-btn {
+  background: #E8C48A;
+  color: #5C3A1E;
+  padding: 6px 16px;
+  border-radius: 25px;
+  font-size: 0.85rem;
+}
+
+.genre-btn.active {
+  background: #C17A3B;
+  color: #FFF5E8;
+}
+
+.books-count {
+  color: #A0522D;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+/* ===== Адаптив для мобильных (800x600) ===== */
+@media (max-width: 800px) {
+  .main-layout {
+    flex-direction: column;
+  }
+  
+  .left-column, .right-column {
+    width: 100%;
+    border-radius: 15px;
+    margin: 5px;
+  }
+  
+  .left-banners, .right-banners {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  
+  .banner-item, .banner-card {
+    flex: 1;
+    min-width: 160px;
+  }
+  
+  .footer-contacts {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .book-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .logo-content {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .header-logo h1 {
+    font-size: 1.5rem;
+  }
+  
+  .genre-filter {
+    justify-content: center;
+  }
+}
+/* ===== Библиотека ===== */
+.book-library {
+  padding: 20px;
+}
+
+.book-library h1 {
+  margin-bottom: 10px;
+}
+
+.library-description {
+  margin-bottom: 25px;
+  line-height: 1.5;
+  color: #4a2a0a;
+}
+
+/* Фильтр по жанрам */
+.genre-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #D2691E;
+  align-items: center;
+}
+
+.filter-label {
+  font-weight: bold;
+  color: #4a2a0a;
+}
+
+.genre-btn {
+  background: rgba(139, 69, 19, 0.2);
+  border: none;
+  padding: 6px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+  color: #4a2a0a;
+}
+
+.genre-btn:hover {
+  background: #D2691E;
+  color: white;
+}
+
+.genre-btn.active {
+  background: #8B4513;
+  color: white;
+}
+
+/* Счётчик книг */
+.books-count {
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+  color: #6b4423;
+  font-weight: bold;
+}
+
+/* Сетка книг */
+.books-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Карточка книги */
+.book-card {
+  display: flex;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 15px;
+  padding: 18px;
+  transition: all 0.2s;
+  border: 1px solid rgba(139, 69, 19, 0.2);
+}
+
+.book-card:hover {
+  background: rgba(255, 255, 255, 0.8);
+  transform: translateX(5px);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.book-icon {
+  font-size: 3rem;
+  min-width: 60px;
+  text-align: center;
+}
+
+.book-info {
+  flex: 1;
+}
+
+.book-info h3 {
+  margin: 0 0 5px 0;
+  color: #4a2a0a;
+  font-size: 1.2rem;
+}
+
+.book-author {
+  font-style: italic;
+  color: #6b4423;
+  margin: 0 0 5px 0;
+  font-size: 0.9rem;
+}
+
+.book-genre {
+  display: inline-block;
+  background: #D2691E;
+  color: white;
+  font-size: 0.7rem;
+  padding: 3px 10px;
+  border-radius: 15px;
+  margin-bottom: 10px;
+}
+
+.book-description {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin: 8px 0 12px 0;
+  color: #333;
+}
+
+.book-btn {
+  background: #8B4513;
+  color: white;
+  border: none;
+  padding: 6px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.2s;
+}
+
+.book-btn:hover {
+  background: #D2691E;
+}
+
+/* Сообщение "книг не найдено" */
+.no-books {
+  text-align: center;
+  padding: 50px;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 15px;
+}
+
+/* Адаптив для мобильных */
+@media (max-width: 800px) {
+  .book-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .genre-filter {
+    justify-content: center;
+  }
+  
+  .filter-label {
+    width: 100%;
+    text-align: center;
+  }
+}
